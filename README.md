@@ -240,8 +240,6 @@ Notes:
 - The `username:password` values used for Surfshark and NordVPN proxy servers are service/manual-setup credentials created for OpenVPN/proxy support. They are NOT your normal subscription login email and password.
 - NordVPN hostnames above are examples based on Nord's manual OpenVPN server list. Replace them if Nord recommends newer servers for your account.
 
-Keep your real `config.yaml` private. Share only a sanitized configuration template, and exclude credentials, browser cookies, device files, and local caches/backups from public repositories.
-
 ## Authentication Notes
 
 ### Credentials
